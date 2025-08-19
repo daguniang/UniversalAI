@@ -11,7 +11,7 @@ export function activate(context: ExtensionContext) {
   proxy = startProxy(configState.proxyPort);
 
   const readerViewProvider = new ReaderViewProvider(context.extensionUri);
-  window.registerWebviewViewProvider('funnyai.readerView', readerViewProvider, {
+  window.registerWebviewViewProvider('universalai.readerView', readerViewProvider, {
     webviewOptions: {
       retainContextWhenHidden: true,
     },

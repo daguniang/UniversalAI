@@ -2,10 +2,10 @@ import { workspace } from 'vscode';
 
 const configState = {
   get proxyPort() {
-    return getConfig('funnyai.proxyPort') as number;
+    return getConfig('universalai.proxyPort') as number;
   },
   get scale() {
-    return getConfig('funnyai.scale') as number;
+    return getConfig('universalai.scale') as number;
   },
 };
 
