@@ -2,7 +2,7 @@
   "name": "universalai",
   "displayName": "UniversalAI",
   "description": "A powerful AI assistant that combines chat, drawing, and intelligent applications all in one.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "engines": {
     "vscode": "^1.62.0"
   },
@@ -10,6 +10,8 @@
     "Other"
   ],
   "keywords": [
+    "万能AI",
+    "universal ai",
     "All-purpose AI",
     "AI",
     "Assistant",
